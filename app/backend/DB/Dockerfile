@@ -4,7 +4,7 @@ WORKDIR /app
 
 #Installation de kaggle et de unzip
 RUN apt-get update && apt-get install -y unzip
-RUN pip install kaggle
+RUN pip install kaggle six
 
 
 # Télécharger et dézipper le dataset
